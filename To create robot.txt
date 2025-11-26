@@ -1,0 +1,6 @@
+robots.txt
+sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://scholars-prog.github.io/scholars-at-globe-website/sitemap.xml
